@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>こもれび珈琲｜制作見本</title>
+  <meta name="description" content="架空のカフェ「こもれび珈琲」の制作見本です。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Old+Mincho:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="./">こもれび珈琲</a>
+      <nav aria-label="ページ内の移動">
+        <a href="#news">お知らせ</a>
+        <a href="#menu">メニュー</a>
+        <a href="#access">店舗案内</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <h1>木かげで、ひと休み。</h1>
+          <p>コーヒーと焼き菓子の小さなお店です。</p>
+          <p class="today" id="today">営業時間 10:00〜18:00（水曜定休）</p>
+          <a class="button" href="#menu">メニューを見る</a>
+        </div>
+        <img id="main-visual" src="images/main-visual.jpg" alt="こもれび珈琲の店内" hidden>
+      </div>
+    </div>
+
+    <section id="news" class="band">
+      <div class="wrap">
+        <h2>お知らせ</h2>
+        <div class="news-item">
+          <button type="button" aria-expanded="false" aria-controls="news-holiday">
+            <time datetime="2026-12-10">12月10日</time>
+            <span>年末年始のお休み</span>
+            <span class="mark" aria-hidden="true"></span>
+          </button>
+          <p id="news-holiday">12月31日（木）から1月3日（日）までお休みします。</p>
+        </div>
+        <div class="news-item">
+          <button type="button" aria-expanded="false" aria-controls="news-winter">
+            <time datetime="2026-12-01">12月1日</time>
+            <span>冬のジンジャーミルクティーを始めました</span>
+            <span class="mark" aria-hidden="true"></span>
+          </button>
+          <p id="news-winter">しょうがを煮出した、温かいミルクティーです。2月末まで（予定）お出しします。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="band alt">
+      <div class="wrap">
+        <h2>メニュー</h2>
+        <p class="note">価格は税込です。</p>
+        <div class="season">
+          <h3>ジンジャーミルクティー</h3>
+          <p>冬季限定</p>
+          <span class="price">620円</span>
+        </div>
+        <ul class="menu">
+          <li><span>ブレンドコーヒー</span><span class="price">500円</span></li>
+          <li><span>カフェラテ</span><span class="price">580円</span></li>
+          <li><span>季節の焼き菓子</span><span class="price">400円</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="access" class="band">
+      <div class="wrap">
+        <h2>店舗案内</h2>
+        <dl>
+          <dt>営業時間</dt><dd>10:00〜18:00</dd>
+          <dt>定休日</dt><dd>水曜日</dd>
+          <dt>住所</dt><dd>〇〇県〇〇市〇〇町1-2-3（架空の住所）</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer>こもれび珈琲は架空のお店です。このページは制作見本です。</footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
