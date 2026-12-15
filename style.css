@@ -67,7 +67,18 @@ dl { display: grid; grid-template-columns: 6em 1fr; row-gap: 16px; }
 dt { font-weight: 700; }
 footer { background: var(--leaf); color: #fff; font-size: .875rem; text-align: center; padding: 32px 24px; }
 
+.about { display: grid; gap: 32px; grid-template-columns: 1fr 1fr; align-items: center; }
+.about img { width: 100%; height: auto; border-radius: 8px; }
+.bottom-bar { display: none; }
+
 @media (max-width: 600px) {
+  .site-header nav { gap: 0; }
+  .about { grid-template-columns: 1fr; }
+  .bottom-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; position: fixed; inset: auto 0 0 0;
+                background: var(--line); border-top: 1px solid var(--line);
+                padding-bottom: env(safe-area-inset-bottom); }
+  .bottom-bar a { justify-content: center; min-height: 56px; background: var(--paper); font-weight: 700; }
+  footer { padding-bottom: 96px; }
   .hero-inner:has(img:not([hidden])) { grid-template-columns: 1fr; }
   .hero-inner { padding-block: 48px; }
   .band { padding-block: 48px; }
