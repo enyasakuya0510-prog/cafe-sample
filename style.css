@@ -21,7 +21,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--yuzu); outline-
 .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
 
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center;
-                     justify-content: space-between; gap: 8px; padding-block: 12px; }
+                     justify-content: space-between; gap: 8px; padding-block: 8px; }
 .logo { font-size: 1.25rem; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
 nav { display: flex; gap: 8px; }
 nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; text-decoration: none; }
